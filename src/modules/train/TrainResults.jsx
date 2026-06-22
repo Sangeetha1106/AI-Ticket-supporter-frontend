@@ -1,0 +1,1 @@
+export default function TrainResults() { return <div className='p-4'>Train Results</div>; }

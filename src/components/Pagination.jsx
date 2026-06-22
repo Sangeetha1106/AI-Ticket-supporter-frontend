@@ -1,0 +1,1 @@
+export default function Pagination() { return <div className='p-4'>Pagination</div>; }

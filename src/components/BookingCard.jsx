@@ -1,0 +1,1 @@
+export default function BookingCard() { return <div className='p-4 border rounded'>Booking Card</div>; }

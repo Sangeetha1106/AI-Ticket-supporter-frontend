@@ -1,0 +1,1 @@
+export default function BusResults() { return <div className='p-4'>Bus Results</div>; }

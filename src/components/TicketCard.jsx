@@ -1,0 +1,1 @@
+export default function TicketCard() { return <div className='p-4 border rounded'>Ticket Card</div>; }

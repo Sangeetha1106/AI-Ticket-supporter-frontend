@@ -1,0 +1,1 @@
+export default function FlightDetails() { return <div className='p-4'>Flight Details</div>; }

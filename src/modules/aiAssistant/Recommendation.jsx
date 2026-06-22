@@ -1,0 +1,1 @@
+export default function Recommendation() { return <div className='p-4'>Recommendation</div>; }

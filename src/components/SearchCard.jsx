@@ -1,0 +1,1 @@
+export default function SearchCard() { return <div className='p-4 border rounded'>Search Card</div>; }

@@ -1,0 +1,1 @@
+export default function ChatMessage({ message }) { return <div className='p-2 border rounded'>{message}</div>; }
